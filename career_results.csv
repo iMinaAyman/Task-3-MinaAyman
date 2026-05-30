@@ -1,0 +1,4 @@
+job_role,skills,score
+AI Research Scientist,Python Deep_Learning TensorFlow PyTorch Mathematics Statistics Research Machine_Learning NLP Computer_Vision Jupyter R,1.0
+ML Engineer,Python TensorFlow PyTorch Machine_Learning MLOps Docker Kubernetes Data_Pipelines Deep_Learning Scikit-learn AWS Model_Deployment,0.9973780754787334
+Backend Developer,Java Python SQL REST_APIs Node.js PostgreSQL MongoDB Git Docker Microservices Authentication Testing,0.8263985253517953

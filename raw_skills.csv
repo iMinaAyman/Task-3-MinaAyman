@@ -1,0 +1,16 @@
+job_role,skills
+Data Scientist,Python SQL Machine_Learning Statistics Pandas NumPy Scikit-learn Data_Analysis Jupyter TensorFlow Matplotlib R
+DevOps Engineer,AWS Docker Kubernetes CI/CD Linux Terraform Jenkins Git Bash Ansible Monitoring Networking
+Backend Developer,Java Python SQL REST_APIs Node.js PostgreSQL MongoDB Git Docker Microservices Authentication Testing
+Frontend Developer,JavaScript React CSS HTML TypeScript Vue UI/UX Git Webpack Testing Responsive_Design Accessibility
+Cloud Architect,AWS Azure GCP Cloud Kubernetes Terraform Networking Security Microservices CI/CD System_Design Docker
+ML Engineer,Python TensorFlow PyTorch Machine_Learning MLOps Docker Kubernetes Data_Pipelines Deep_Learning Scikit-learn AWS Model_Deployment
+Full_Stack Developer,JavaScript React Node.js SQL MongoDB REST_APIs CSS Git Docker TypeScript Authentication Testing
+Data Engineer,Python SQL Spark Airflow Data_Pipelines AWS ETL Kafka PostgreSQL Hadoop Data_Modeling Git
+Cybersecurity Engineer,Security Linux Networking Python Penetration_Testing Cryptography Firewalls SIEM Bash Risk_Assessment Authentication Compliance
+Site Reliability Engineer,Linux Python Monitoring Kubernetes AWS Automation CI/CD Bash Networking Incident_Response Docker Git
+AI Research Scientist,Python Deep_Learning TensorFlow PyTorch Mathematics Statistics Research Machine_Learning NLP Computer_Vision Jupyter R
+Database Administrator,SQL PostgreSQL MySQL MongoDB Performance_Tuning Backup Linux Oracle Data_Modeling Security Replication Bash
+Mobile Developer,Swift Kotlin React_Native Flutter JavaScript UI/UX REST_APIs Git Testing Firebase Performance Accessibility
+Blockchain Developer,Solidity JavaScript Python Ethereum Smart_Contracts Web3 Cryptography Node.js Git Testing Security DeFi
+Systems Programmer,C C++ Rust Linux Assembly Performance Networking Memory_Management Bash Systems_Design Debugging Git
